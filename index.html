@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Tools and Safety in SMAW</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tools and Safety in SMAW</title>
+  <style>
+    /* ===== Reset & Fonts ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #3a0ca3, #7209b7, #4361ee, #4cc9f0);
+      background-attachment: fixed;
+      background-size: 400% 400%;
+      animation: gradientMove 15s ease infinite;
+      color: white;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ===== Fixed Logo ===== */
+    .logo {
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      z-index: 1000;
+    }
+
+    .logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    /* ===== Header ===== */
+    header {
+      text-align: center;
+      padding: 120px 20px 60px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      color: #ffcc00;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      opacity: 0.95;
+    }
+
+    /* ===== Equipment Section ===== */
+    .equipment-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 40px 60px 80px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      cursor: pointer;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      border: 2px solid rgba(255,255,255,0.2);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+      color: #ffb703;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.4);
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: #fff;
+      opacity: 0.9;
+    }
+
+    /* ===== Safety Tips Section ===== */
+    .safety-section {
+      background: rgba(0, 0, 0, 0.4);
+      padding: 60px 40px;
+      border-top: 2px solid rgba(255,255,255,0.2);
+    }
+
+    .safety-section h2 {
+      text-align: center;
+      font-size: 2.3rem;
+      margin-bottom: 40px;
+      color: #ffcc00;
+    }
+
+    .safety-tips {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      text-align: center;
+    }
+
+    .tip {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 15px;
+      transition: 0.3s ease;
+    }
+
+    .tip:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: scale(1.05);
+    }
+
+    .tip h4 {
+      margin-bottom: 10px;
+      color: #4cc9f0;
+      font-size: 1.2rem;
+    }
+
+    .tip p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+      color: #fff;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 35px 20px;
+      font-size: 1rem;
+      background: rgba(0, 0, 0, 0.6);
+      border-top: 1px solid rgba(255,255,255,0.2);
+      line-height: 1.8;
+    }
+
+    footer h3 {
+      color: #ffcc00;
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #4cc9f0;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Fixed Logo -->
+  <div class="logo">
+    <img src="https://i.imgur.com/38hp4TD.jpeg" alt="SMAW Logo">
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1>Tools and Safety in SMAW</h1>
+    <p>Discover the essential equipment and safety practices of Shielded Metal Arc Welding</p>
+  </header>
+
+  <!-- Equipment Section -->
+  <section class="equipment-section">
+    <div class="card" onclick="alert('Welding Machine - Provides the necessary current for the welding arc.')">
+      <h3>Welding Machine</h3>
+      <p>Supplies electric current for welding operations.</p>
+    </div>
+
+    <div class="card" onclick="alert('Electrode Holder - Holds the electrode securely and conducts current.')">
+      <h3>Electrode Holder</h3>
+      <p>Clamps the electrode while conducting current through it.</p>
+    </div>
+
+    <div class="card" onclick="alert('Ground Clamp - Completes the electrical circuit in SMAW.')">
+      <h3>Ground Clamp</h3>
+      <p>Connects the workpiece to complete the welding circuit.</p>
+    </div>
+
+    <div class="card" onclick="alert('Chipping Hammer - Used to remove slag and clean the weld area.')">
+      <h3>Chipping Hammer</h3>
+      <p>Removes slag from the weld bead surface.</p>
+    </div>
+
+    <div class="card" onclick="alert('Wire Brush - Cleans and polishes the weld area.')">
+      <h3>Wire Brush</h3>
+      <p>Used to clean and polish after removing slag.</p>
+    </div>
+
+    <div class="card" onclick="alert('Safety Gear - Includes helmet, gloves, and protective clothing.')">
+      <h3>Safety Gear</h3>
+      <p>Protects welders from sparks, UV light, and hot metal.</p>
+    </div>
+  </section>
+
+  <!-- Safety Tips Section -->
+  <section class="safety-section">
+    <h2>⚠️ Welding Safety Tips</h2>
+    <div class="safety-tips">
+      <div class="tip">
+        <h4>Wear Proper PPE</h4>
+        <p>Always use gloves, helmet, and flame-resistant clothing during welding.</p>
+      </div>
+
+      <div class="tip">
+        <h4>Check Equipment</h4>
+        <p>Inspect cables, clamps, and electrode holders for damage before use.</p>
+      </div>
+
+      <div class="tip">
+        <h4>Ensure Proper Ventilation</h4>
+        <p>Work in well-ventilated areas to avoid inhaling toxic fumes.</p>
+      </div>
+
+      <div class="tip">
+        <h4>Keep Flammables Away</h4>
+        <p>Remove all flammable materials near your welding area.</p>
+      </div>
+
+      <div class="tip">
+        <h4>Stay Focused</h4>
+        <p>Never weld when tired or distracted — focus ensures safety and precision.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact Info -->
+  <footer>
+    <h3>Contact Information</h3>
+    <p>📧 Gmail: <a href="mailto:jhamilpdelaza@gmail.com">jhamilpdelaza@gmail.com</a></p>
+    <p>📱 Phone: <a href="tel:09566435929">09566435929</a></p>
+    <p>© 2025 Tools and Safety in SMAW | Designed for Education and Awareness     CREATED BY:JHAMIL DELAZA FROM 11 MATATAG</p>
+  </footer>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
